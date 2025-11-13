@@ -1,6 +1,6 @@
 package services;
 /**
- * autor: Génesis
+ * autor: Jair Patiño
  * fecha: 11/11/2025
  * descripción:
  * clase de implementacion de un servicio que obtiene el nombre de usuatio

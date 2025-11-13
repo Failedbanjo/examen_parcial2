@@ -1,6 +1,6 @@
 package controllers;
 /**
- * autor: Génesis
+ * autor: Jair Patiño
  * fecha: 11/11/2025
  * descripción: este servlet se encarga de gestionar el proceso de autenticacion y manejo de sesiones dentro de la app
  */
@@ -30,7 +30,7 @@ public class LoginServlet extends HttpServlet {
      * metodo do get que se ejecuta cuando el usuario entra al login desde el navegador
      */
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-       //se crea un instancia del servicio que revisa la sesion (logginservicesessionimpl)
+        //se crea un instancia del servicio que revisa la sesion (logginservicesessionimpl)
         LoginService auth = new LoginServiceSessionImplement();
         //si hay un usuario guardado en sesion devuelve un optional conn su nombre
         //si no, devuelve vacio
@@ -66,7 +66,7 @@ public class LoginServlet extends HttpServlet {
                 out.println("<body>");
                 out.println("<h1>Hola "+ usernameOptional.get() +" has iniciado sesión con éxito!</h1>");
                 //salida del contador
-                out.println("<p>Has iniciado sesión <span class='admin'>" + contador + "</span> veces.</p>");
+                out.println("<p>Has iniciado sesión <span class'admin'>" + contador + "</span> veces.</p>");
 
                 //req.getContextPath() devuelve el nombre base de la aplicacion
                 //para que los enlaces sean correctos sin importar el contexto

@@ -22,10 +22,12 @@ public class AgregarCarroServlet extends HttpServlet {
         Long id = Long.parseLong(req.getParameter("id"));
         ProductoService service = new ProductoServiceImplement();
         Optional<Producto> producto = service.porId(id);
+
         if (producto.isPresent()) {
             ItemCarro item = new ItemCarro( 1, producto.get());
             HttpSession session = req.getSession();
             DetalleCarro detalleCarro;
+
             if (session.getAttribute("carro") == null) {
                 detalleCarro= new DetalleCarro();
                 session.setAttribute("carro", detalleCarro);

@@ -27,8 +27,4 @@ public class DetalleCarro {
     public List<ItemCarro> getItem() {return items;}
 
     public double getTotal() { return items.stream().mapToDouble(ItemCarro::getSubtotal).sum();}
-
-
-
-
 }

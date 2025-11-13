@@ -7,7 +7,7 @@ import java.util.Optional;
 /**
  * Interfaz ProductoServices.
  *
- * @author Genesis Escobar
+ * @author Jair Patiño
  * @version 1.0
  * @since 2025-11-06
  *
@@ -32,4 +32,3 @@ public interface ProductoService {
     List<Producto> listar();
     Optional<Producto> porId(Long id);
 }
-

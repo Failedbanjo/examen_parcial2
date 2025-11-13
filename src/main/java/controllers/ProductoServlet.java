@@ -1,7 +1,7 @@
 package controllers;
 
 /**
- * autor: Génesis
+ * autor: Jair Patiño
  * fecha: 11/11/2025
  * descripción: servlet encargado de mostrar un listado de productos en formato HTML.
  * Si el usuario ha iniciado sesión, se muestra un mensaje de bienvenida
@@ -60,7 +60,7 @@ public class ProductoServlet extends HttpServlet {
             out.println("<meta charset=utf-8>");
             out.println("<title>Listado de Productos</title>");
             if (usernameOptional.isPresent()) {
-                out.println("div style='color: blue;'>Hola" + usernameOptional.get() + "Bienvenido!</div>");
+                out.println("<div style='color: blue;'>Hola" + usernameOptional.get() + "Bienvenido!</div>");
             }
             // Vincula el archivo CSS para los estilos
             out.println("<link rel='stylesheet' href='" + req.getContextPath() + "/styles.css'>");
@@ -72,7 +72,7 @@ public class ProductoServlet extends HttpServlet {
 
             // Si hay un usuario autenticado, se muestra su nombre y un saludo
             if (usernameOptional.isPresent()) {
-                out.println("<h2 class='bienvenido'>Hola <span class='admin'>" + usernameOptional.get() + "</span> ¡Bienvenido!</h2>");
+                out.println("<h2 class='bienvenido'>Hola <span class='admin'>" + usernameOptional.get() + "</span> ¡Bienvenido!:D</h2>");
             }
 
             // Contenedor de la tabla para aplicar estilos CSS fácilmente
@@ -102,7 +102,7 @@ public class ProductoServlet extends HttpServlet {
                     out.println("<td>" + p.getPrecio() + "</td>");
                     out.println("<td><a href=\""
                             +req.getContextPath()
-                            +"/agregar-carro?id=?"
+                            +"/agregar-carro?id="
                             +p.getIdProducto()
                             +"\">Agregar Producto al carro</a></td>");
                 }

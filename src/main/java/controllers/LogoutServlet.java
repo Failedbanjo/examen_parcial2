@@ -1,6 +1,6 @@
 package controllers;
 /**
- * autor: Génesis
+ * autor: Jair Patiño
  * fecha: 11/11/2025
  * descripción: servlet que es el complemento de LoginServlet
  * cierra la sesion del usuario y luego lo redirige al login otra vez

@@ -4,7 +4,7 @@ import jakarta.servlet.http.HttpServletRequest;
 
 import java.util.Optional;
 /**
- * autor: Génesis
+ * autor: Jair Patiño
  * fecha: 11/11/2025
  * descripción:
  * interfaz que define se reciba una peticion http que decuelca un
@@ -14,11 +14,11 @@ import java.util.Optional;
 
 public interface LoginService {
     /**metodo que se debe implementar
-    *optional que puede conyener el username en string
-    * o estar vacio si no hay sesion
+     *optional que puede conyener el username en string
+     * o estar vacio si no hay sesion
      * getUsername nombre del metodo
      * httpservletrequest se encarga de recibir la peticion hhtp actual
      * que contiene la informacion de la sesion y del usuario
-    */
+     */
     Optional<String> getUsername(HttpServletRequest request);
 }

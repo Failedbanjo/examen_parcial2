@@ -2,7 +2,7 @@
 /* ==== ESTILO PARA EL MENSAJE DE BIENVENIDA ==== */
 .bienvenido {
     font-size: 28px;
-    color: #3e6b52; /* verde bosque suave */
+    color: #5d4037; /* Marrón oscuro para texto (era #3e6b52) */
     text-align: center;
     margin-top: 40px;
     font-weight: 400;
@@ -12,13 +12,13 @@
 /* Fuente base y color de fondo */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f8f5; /* verde menta muy claro */
+    background-color: #fff5f5; /* Rosa pálido (era #f2f8f5) */
     margin: 40px;
 }
 
 /* Título principal */
 h1 {
-    color: #3e6b52; /* verde bosque suave */
+    color: #d9534f; /* Rojo principal (era #3e6b52) */
     text-align: center;
 }
 
@@ -31,7 +31,7 @@ h1 {
 /* Estilo base de los enlaces  */
 .links a {
     margin: 0 10px;
-    color: #5fa47a; /* verde medio pastel */
+    color: #e57373; /* Rojo pastel medio (era #5fa47a) */
     text-decoration: none;
     font-weight: bold;
 }
@@ -39,13 +39,13 @@ h1 {
 /* Efecto hover  */
 .links a:hover {
     text-decoration: underline;
-    color: #3b7a56; /* verde más oscuro */
+    color: #d9534f; /* Rojo principal (era #3b7a56) */
 }
 
 /* ==== TEXTO DE ADMIN ==== */
 /* Destacar texto de administrador  */
 .admin {
-    color: #D1508E;
+    color: #c9302c; /* Rojo oscuro (era #D1508E) */
     font-weight: bold;
 }
 
@@ -66,19 +66,19 @@ table {
 /* Bordes y alineación centrada */
 th, td {
     padding: 10px;
-    border: 1px solid #c8e0d1; /* borde verde pálido */
+    border: 1px solid #ffcdd2; /* Borde rojo pálido (era #c8e0d1) */
     text-align: center;
 }
 
 /* Encabezado con fondo */
 th {
-    background-color: #8dcfb3; /* verde menta más fuerte */
+    background-color: #ef9a9a; /* Rojo pastel header (era #8dcfb3) */
     color: white;
 }
 
 /* Filas pares con fondo */
 tr:nth-child(even) {
-    background-color: #e4f4eb; /* verde pastel muy suave */
+    background-color: #ffebee; /* Rosa suave (era #e4f4eb) */
 }
 
 /* ==== ESTILOS LOGIN ==== */
@@ -89,13 +89,13 @@ tr:nth-child(even) {
     background: white;
     padding: 30px;
     border-radius: 12px;
-    box-shadow: 0 0 15px rgba(70, 130, 90, 0.2);
+    box-shadow: 0 0 15px rgba(217, 83, 79, 0.2); /* Sombra roja (era sombra verde) */
     text-align: center;
 }
 
 /* Título del login  */
 .login-container h1 {
-    color: #4e9374;
+    color: #d9534f; /* Rojo principal (era #4e9374) */
     margin-bottom: 25px;
 }
 
@@ -110,13 +110,13 @@ tr:nth-child(even) {
 .login-container input[type="text"],
 .login-container input[type="password"] {
     padding: 10px;
-    border: 1px solid #b8d9c4;
+    border: 1px solid #ffcdd2; /* Borde rojo pálido (era #b8d9c4) */
     border-radius: 6px;
 }
 
 /* Botón principal */
 .login-container input[type="submit"] {
-    background: #6fbf97;
+    background: #e57373; /* Rojo pastel medio (era #6fbf97) */
     color: white;
     font-weight: bold;
     border: none;
@@ -127,12 +127,12 @@ tr:nth-child(even) {
 
 /* Hover */
 .login-container input[type="submit"]:hover {
-    background: #549e78;
+    background: #d9534f; /* Rojo principal (era #549e78) */
 }
 
 /* Mensaje de error */
 .login-container .error {
-    color: #b64b4b;
+    color: #b64b4b; /* Se mantiene (ya era rojo) */
     font-weight: bold;
 }
 
@@ -145,7 +145,7 @@ tr:nth-child(even) {
 
 /* Texto descriptivo  */
 .index-container p {
-    color: #3e5f4c;
+    color: #5d4037; /* Marrón oscuro (era #3e5f4c) */
     font-size: 18px;
     margin-bottom: 20px;
 }
@@ -155,7 +155,7 @@ tr:nth-child(even) {
     display: inline-block;
     margin: 10px;
     padding: 12px 25px;
-    background: #7bcfa5;
+    background: #ef9a9a; /* Rojo pastel (era #7bcfa5) */
     color: white;
     text-decoration: none;
     border-radius: 8px;
@@ -165,7 +165,7 @@ tr:nth-child(even) {
 
 /* Hover */
 .index-container .links a:hover {
-    background: #59a981;
+    background: #e57373; /* Rojo medio (era #59a981) */
 }
 
 /* ==== MENSAJES DEL SERVLET ==== */
@@ -176,13 +176,13 @@ tr:nth-child(even) {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 0 15px rgba(80, 120, 90, 0.2);
+    box-shadow: 0 0 15px rgba(217, 83, 79, 0.2); /* Sombra roja (era sombra verde) */
     text-align: center;
 }
 
 /* Título del mensaje */
 .message-container h1 {
-    color: #4e9374;
+    color: #d9534f; /* Rojo principal (era #4e9374) */
     margin-bottom: 20px;
 }
 
@@ -191,7 +191,7 @@ tr:nth-child(even) {
     display: inline-block;
     margin-top: 15px;
     padding: 10px 20px;
-    background: #7bcfa5;
+    background: #ef9a9a; /* Rojo pastel (era #7bcfa5) */
     color: white;
     text-decoration: none;
     border-radius: 6px;
@@ -201,5 +201,5 @@ tr:nth-child(even) {
 
 /* Hover */
 .message-container a:hover {
-    background: #59a981;
+    background: #e57373; /* Rojo medio (era #59a981) */
 }
