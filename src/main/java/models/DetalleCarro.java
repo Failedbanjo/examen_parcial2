@@ -4,12 +4,15 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * autor: Jair Patiño
+ * fecha: 21/11/2025
+ */
 public class DetalleCarro {
     private List<ItemCarro> items;
 
     public DetalleCarro() {this.items = new ArrayList<>();}
 
-    /*Implementamos un metodo para agregar un producto al carro*/
     public void addItemCarro(ItemCarro itemCarro) {
         if(items.contains(itemCarro)) {
             Optional<ItemCarro> optionalItemCarro = items.stream()
@@ -25,6 +28,5 @@ public class DetalleCarro {
     }
 
     public List<ItemCarro> getItem() {return items;}
-
-    public double getTotal() { return items.stream().mapToDouble(ItemCarro::getSubtotal).sum();}
+    public double getTotal() { return items.stream().mapToDouble(ItemCarro::getSubtotal).sum(); }
 }

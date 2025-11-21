@@ -2,6 +2,10 @@ package models;
 
 import java.util.Objects;
 
+/**
+ * autor: Jair Patiño
+ * fecha: 21/11/2025
+ */
 public class ItemCarro {
     private int cantidad;
     private Producto producto;
@@ -12,31 +16,17 @@ public class ItemCarro {
     }
 
     public int getCantidad() { return cantidad; }
-
-    public void setCantidad(int cantidad) {
-        this.cantidad = cantidad; }
-
-    public Producto getProducto() {
-        return producto; }
-
-    public void setProducto(Producto producto) {
-        this.producto = producto;
-    }
-    /**
-     * Creamos un metodo para comparar si ya un producto esta en la lista del carrito
-     * de compras y no repetirlo
-     */
+    public void setCantidad(int cantidad) { this.cantidad = cantidad; }
+    public Producto getProducto() { return producto; }
+    public void setProducto(Producto producto) { this.producto = producto; }
 
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
-
         ItemCarro itemCarro = (ItemCarro) o;
-        return Objects.equals(producto.getIdProducto(), itemCarro.producto.getIdProducto());
+        return Objects.equals(producto.getId(), itemCarro.producto.getId());
     }
 
-    public double getSubtotal() {
-        return cantidad * producto.getPrecio();
-    }
+    public double getSubtotal() { return cantidad * producto.getPrecio(); }
 }
